@@ -74,6 +74,6 @@ The agents and `CLAUDE.md` live in this workspace. To use them in a code repo, o
 
 - Run one project end to end before trusting the team with a second.
 - Fill in the **Unknown** items in `platform-profile.md` first; most errors start where it is silent.
-- Put the official logo files in `brand/` so Design can use them.
+- The official logo files are in `brand/logos/` (copied from the Invisory Brand Kit in Drive).
 - After each project, a short retro: what did you catch at a gate that an agent should have caught? Add one line to that agent's file.
 - When you change `CLAUDE.md`, bump the protocol version; every handoff states it.

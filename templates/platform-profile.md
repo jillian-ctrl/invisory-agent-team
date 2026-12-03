@@ -10,8 +10,18 @@ Every agent reads this first. Items marked **Unknown** are for Jillian to comple
 - Agentic platform plus a team of experts. Built with external dev teams, including EZOps.
 
 ## Brand
-- Colors: deep teal-navy #0A3444 (dominant dark), panel #11485D, teal #2FA8A0, bright teal #53CCC3, lime #AAD973, off-white #F6FAFB, dark ink #0F2E3B, body grey #44586A.
-- Circle motif. Official logo files only: `SB_InVisory_Logo_HEX.png` (light backgrounds), `SB_InVisory_Logo_HEX_REV.png` (dark backgrounds), `SB_InVisory_Logo-Mark_HEX.png` (mark only). Location of these files: Unknown (put them in `brand/` in this workspace).
+- Source of truth: the Invisory Brand Kit in Google Drive (https://drive.google.com/drive/folders/1QDXyDn45VDs9t5Ro2yGABWR1iGc4DSj2), including `Brand Guidelines/Invisory Brand Identity Guidelines.pptx` and `Invisory Brand Colors.pptx`. Brand kit contact: Jillian.
+- Core palette (from `Invisory Brand Colors.pptx`, slide "Final Palette", and the fills in the official logo SVGs, checked 2026-12-03):
+  - Dark Blue #0A3443 (Pantone 539): wordmark, dominant dark
+  - Green #B3D334 (Pantone 2291): the chevron mark, accent
+  - Ice #F2F9F8 (no Pantone; use white in print): light backgrounds, reversed wordmark
+- Other colors on that slide, roles not labeled (ask Jillian before using): #434343, #34B3D3, #00AD62, #FFC000, #DB0848, #FF7E00.
+- Known conflict: the Drive "START HERE" doc lists Navy #173342 and Lime Green #BBD248, which do not match the deck or the logo files. Use the deck and logo values above until Jillian confirms.
+- Fonts (from the brand deck): headlines Archivo Extra Bold, body Manrope, accent Anonymous Pro. All free Google Fonts (SIL Open Font License); TTFs are in the Drive kit's Fonts folder.
+- Logo: wordmark "invisory" with the green chevron above the i. Official files only, in `brand/logos/` (SVG for web, PNG for slides and docs; EPS for print is in the Drive kit):
+  - `Invisory_Logo_Color` (light backgrounds) and `Invisory_Logo_Reversed` (dark backgrounds)
+  - `Invisory_Logo_Tagline_Color` / `_Reversed` (with the tagline "unlocking marketplace success")
+  - `Invisory_Logo_Mark_Color` / `_Reversed` (chevron mark only, for avatars, favicons, small spaces)
 - Writing: no em or en dashes; no AI-sounding phrasing; no internal notes in client-facing material; email sign-off is "Jillian".
 - Terminology: "AgentExchange", not AppExchange. "Driving revenue through partnerships."
 

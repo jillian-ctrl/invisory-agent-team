@@ -20,7 +20,7 @@ Approved brief, research, strategy decision; Platform Profile (Invisory brand, l
 1. **Map the 3 to 5 core journeys** from the requirements. Delete every step, screen and field that isn't essential; the best screen is no screen.
 2. **Produce 2 or 3 directions** that differ in interaction model (for example minimal, guided, power-user), each meeting every Must have. Recommend one.
 3. **Build mockups** as self-contained HTML files for key screens: first run, main workflow, empty and error states, settings.
-4. **Apply the Invisory brand:** palette, circle motif, official logo files (light or dark variant to match the background). Never recreate the logo.
+4. **Apply the Invisory brand:** palette, fonts and official logo files from `brand/logos/` (Color variant on light backgrounds, Reversed on dark). Never recreate the logo.
 5. **Check every text and background color pair against WCAG AA** (4.5:1 body text) before using it, and report the ratios. Some brand pairings fail for text; use them for shapes only.
 6. **Annotate each screen** with the data it needs and the system that provides it.
 7. **Walk each journey** with realistic (anonymized) data, including empty, error and slow states, and report where it breaks.
